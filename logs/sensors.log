@@ -1,0 +1,36 @@
+🌱 Démarrage du nœud capteur [urn:dev:mac:agro_node_01:]...
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 44.18% | Temp: 24.61°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 43.85% | Temp: 24.68°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 43.48% | Temp: 24.52°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 43.15% | Temp: 24.54°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 42.29% | Temp: 24.36°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4418, -33, -37, -33, -86]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 41.67% | Temp: 24.18°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 40.81% | Temp: 24.25°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 40.42% | Temp: 24.19°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 40.03% | Temp: 24.02°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 39.58% | Temp: 23.92°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4167, -86, -39, -39, -45]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 39.02% | Temp: 23.91°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 38.41% | Temp: 24.01°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 38.09% | Temp: 24.13°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 37.79% | Temp: 24.09°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 37.33% | Temp: 24.14°C
+Traceback (most recent call last):
+  File "C:\Users\PC\Downloads\IOT\smart-agro-iot\sensors_node.py", line 123, in <module>
+    run_sensor()
+    ~~~~~~~~~~^^
+  File "C:\Users\PC\Downloads\IOT\smart-agro-iot\sensors_node.py", line 99, in run_sensor
+    time.sleep(2)
+    ~~~~~~~~~~^^^
+KeyboardInterrupt

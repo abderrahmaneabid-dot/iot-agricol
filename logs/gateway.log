@@ -1,0 +1,38 @@
+⚠️ MongoDB non détectée -> Bascule automatique sur stockage local (agro_data.json)
+⚠️ Broker MQTT non détecté -> Mode simulation des publications MQTT activé
+🔍 [Découverte CoAP] Actionneur enregistré dans l'annuaire : </.well-known/core>;ct="40",</pompe/etat>,<https://christian.amsuess.com/tools/aiocoap/#version-0.4.17>;rel="impl-info"
+
+🌐 IoT Gateway en écoute sur UDP 127.0.0.1:33033...
+
+🆕 [Annuaire Dynamique] Nouvel objet découvert et enregistré : urn:dev:mac:agro_node_01:
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [44.18, 43.85, 43.48, 43.15, 42.29]% | Temp : 24.54°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [41.67, 40.81, 40.42, 40.03, 39.58]% | Temp : 24.11°C | Pompe: OFF
+Traceback (most recent call last):
+  File "C:\Users\PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\PC\Downloads\IOT\smart-agro-iot\iot_gateway.py", line 175, in gateway_loop
+    cbor_data, addr = await loop.sock_recvfrom(sock, 4096)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\proactor_events.py", line 711, in sock_recvfrom
+    return await self._proactor.recvfrom(sock, bufsize)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\PC\Downloads\IOT\smart-agro-iot\iot_gateway.py", line 205, in <module>
+    asyncio.run(gateway_loop())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 132, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
