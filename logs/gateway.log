@@ -6,9 +6,121 @@
 
 🆕 [Annuaire Dynamique] Nouvel objet découvert et enregistré : urn:dev:mac:agro_node_01:
 📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
-   -> Série Humidité reconstruite : [44.18, 43.85, 43.48, 43.15, 42.29]% | Temp : 24.54°C | Pompe: OFF
+   -> Série Humidité reconstruite : [44.32, 44.01, 43.36, 42.72, 42.37]% | Temp : 24.45°C | Pompe: OFF
 📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
-   -> Série Humidité reconstruite : [41.67, 40.81, 40.42, 40.03, 39.58]% | Temp : 24.11°C | Pompe: OFF
+   -> Série Humidité reconstruite : [41.66, 41.32, 40.75, 39.89, 39.58]% | Temp : 24.6°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [38.72, 38.31, 37.65, 37.28, 36.68]% | Temp : 24.54°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [35.99, 35.14, 34.46, 33.79, 33.13]% | Temp : 24.59°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [32.51, 32.03, 31.62, 30.74, 30.03]% | Temp : 24.63°C | Pompe: OFF
+📢 [MQTT Publish -> agro/alertes] ALERTE_SECHERESSE: Humidité critique (30.03% < 32.0%). Activation de la pompe !
+🎯 [CoAP PUT -> Pompe] Commande 'ON' confirmée : {'status': 'UPDATED', 'etat': 'ON'}
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [29.6, 31.3, 32.95, 35.31, 37.48]% | Temp : 24.76°C | Pompe: ON
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [39.04, 40.72, 42.42, 44.07, 46.2]% | Temp : 24.58°C | Pompe: ON
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [47.9, 50.17, 51.76, 54.06, 56.23]% | Temp : 24.26°C | Pompe: ON
+📢 [MQTT Publish -> agro/alertes] IRRIGATION_TERMINEE: Humidité optimale atteinte (56.23% > 55.0%). Arrêt de la pompe.
+🎯 [CoAP PUT -> Pompe] Commande 'OFF' confirmée : {'status': 'UPDATED', 'etat': 'OFF'}
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [58.18, 57.5, 56.91, 56.53, 56.22]% | Temp : 24.46°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [55.5, 54.8, 54.42, 54.09, 53.36]% | Temp : 24.7°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [52.49, 52.05, 51.4, 50.92, 50.04]% | Temp : 24.77°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [49.24, 48.65, 47.96, 47.56, 46.82]% | Temp : 24.75°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [45.94, 45.05, 44.64, 43.88, 43.55]% | Temp : 24.76°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [42.7, 41.96, 41.66, 40.82, 40.51]% | Temp : 24.71°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [39.82, 39.3, 38.78, 37.9, 37.52]% | Temp : 24.73°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [37.21, 36.36, 35.62, 34.77, 34.07]% | Temp : 24.57°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [33.59, 32.8, 32.07, 31.36, 30.78]% | Temp : 24.44°C | Pompe: OFF
+📢 [MQTT Publish -> agro/alertes] ALERTE_SECHERESSE: Humidité critique (30.78% < 32.0%). Activation de la pompe !
+🎯 [CoAP PUT -> Pompe] Commande 'ON' confirmée : {'status': 'UPDATED', 'etat': 'ON'}
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [29.94, 32.01, 34.24, 36.54, 38.63]% | Temp : 24.61°C | Pompe: ON
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [40.88, 42.68, 44.48, 46.05, 48.12]% | Temp : 24.58°C | Pompe: ON
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [50.34, 52.81, 54.81, 57.18, 59.18]% | Temp : 24.65°C | Pompe: ON
+📢 [MQTT Publish -> agro/alertes] IRRIGATION_TERMINEE: Humidité optimale atteinte (59.18% > 55.0%). Arrêt de la pompe.
+🎯 [CoAP PUT -> Pompe] Commande 'OFF' confirmée : {'status': 'UPDATED', 'etat': 'OFF'}
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [61.45, 60.61, 59.93, 59.48, 58.96]% | Temp : 24.85°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [58.4, 58.05, 57.74, 57.34, 56.74]% | Temp : 24.76°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [56.43, 55.71, 54.94, 54.45, 54.03]% | Temp : 24.16°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [53.37, 52.65, 51.97, 51.53, 51.05]% | Temp : 23.79°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [50.74, 50.33, 49.55, 48.79, 48.35]% | Temp : 23.84°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [47.49, 47.17, 46.55, 45.79, 45.07]% | Temp : 23.93°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [44.29, 43.48, 42.89, 42.52, 41.65]% | Temp : 23.76°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [40.79, 40.37, 40.05, 39.33, 38.66]% | Temp : 23.49°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [38.0, 37.29, 36.97, 36.19, 35.6]% | Temp : 23.34°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [35.05, 34.18, 33.43, 32.87, 32.42]% | Temp : 23.53°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [31.84, 30.96, 30.5, 29.66, 29.0]% | Temp : 23.37°C | Pompe: OFF
+📢 [MQTT Publish -> agro/alertes] ALERTE_SECHERESSE: Humidité critique (29.0% < 32.0%). Activation de la pompe !
+🎯 [CoAP PUT -> Pompe] Commande 'ON' confirmée : {'status': 'UPDATED', 'etat': 'ON'}
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [28.41, 30.43, 32.61, 34.24, 35.96]% | Temp : 23.17°C | Pompe: ON
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [37.75, 39.67, 41.23, 43.32, 45.1]% | Temp : 23.23°C | Pompe: ON
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [47.36, 49.67, 51.9, 53.9, 55.72]% | Temp : 23.23°C | Pompe: ON
+📢 [MQTT Publish -> agro/alertes] IRRIGATION_TERMINEE: Humidité optimale atteinte (55.72% > 55.0%). Arrêt de la pompe.
+🎯 [CoAP PUT -> Pompe] Commande 'OFF' confirmée : {'status': 'UPDATED', 'etat': 'OFF'}
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [57.75, 57.32, 57.0, 56.59, 56.06]% | Temp : 22.96°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [55.28, 54.47, 53.72, 53.38, 52.84]% | Temp : 23.28°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [52.43, 51.73, 50.86, 50.18, 49.69]% | Temp : 23.63°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [49.15, 48.63, 48.24, 47.88, 47.51]% | Temp : 23.43°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [46.77, 46.4, 45.81, 45.28, 44.81]% | Temp : 23.4°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [44.28, 43.78, 42.92, 42.18, 41.8]% | Temp : 23.49°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [40.91, 40.36, 39.78, 39.22, 38.49]% | Temp : 23.67°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [37.97, 37.41, 37.09, 36.75, 36.42]% | Temp : 23.93°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [35.99, 35.14, 34.65, 34.28, 33.74]% | Temp : 23.82°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [33.43, 32.78, 32.31, 31.56, 31.18]% | Temp : 23.5°C | Pompe: OFF
+📢 [MQTT Publish -> agro/alertes] ALERTE_SECHERESSE: Humidité critique (31.18% < 32.0%). Activation de la pompe !
+🎯 [CoAP PUT -> Pompe] Commande 'ON' confirmée : {'status': 'UPDATED', 'etat': 'ON'}
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [30.51, 32.2, 33.85, 35.92, 38.42]% | Temp : 23.56°C | Pompe: ON
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [40.89, 42.6, 44.19, 46.15, 48.26]% | Temp : 23.54°C | Pompe: ON
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [50.46, 51.97, 54.07, 56.47, 58.42]% | Temp : 23.65°C | Pompe: ON
+📢 [MQTT Publish -> agro/alertes] IRRIGATION_TERMINEE: Humidité optimale atteinte (58.42% > 55.0%). Arrêt de la pompe.
+🎯 [CoAP PUT -> Pompe] Commande 'OFF' confirmée : {'status': 'UPDATED', 'etat': 'OFF'}
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [60.8, 60.4, 60.04, 59.24, 58.53]% | Temp : 23.47°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [57.94, 57.44, 56.62, 55.76, 55.2]% | Temp : 23.63°C | Pompe: OFF
+📥 [Paquet CBOR reçu de urn:dev:mac:agro_node_01:]
+   -> Série Humidité reconstruite : [54.42, 53.71, 53.0, 52.34, 51.88]% | Temp : 23.79°C | Pompe: OFF
 Traceback (most recent call last):
   File "C:\Users\PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 127, in run
     return self._loop.run_until_complete(task)

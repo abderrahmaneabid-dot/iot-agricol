@@ -1,31 +1,558 @@
 🌱 Démarrage du nœud capteur [urn:dev:mac:agro_node_01:]...
-  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 44.18% | Temp: 24.61°C
-  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 43.85% | Temp: 24.68°C
-  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 43.48% | Temp: 24.52°C
-  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 43.15% | Temp: 24.54°C
-  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 42.29% | Temp: 24.36°C
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 44.32% | Temp: 24.59°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 44.01% | Temp: 24.47°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 43.36% | Temp: 24.37°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 42.72% | Temp: 24.4°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 42.37% | Temp: 24.43°C
 
 📦 Paquet prêt à l'envoi :
-   -> Deltas calculés : [4418, -33, -37, -33, -86]
+   -> Deltas calculés : [4432, -31, -65, -64, -35]
    -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
    -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
 
-  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 41.67% | Temp: 24.18°C
-  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 40.81% | Temp: 24.25°C
-  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 40.42% | Temp: 24.19°C
-  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 40.03% | Temp: 24.02°C
-  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 39.58% | Temp: 23.92°C
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 41.66% | Temp: 24.48°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 41.32% | Temp: 24.61°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 40.75% | Temp: 24.61°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 39.89% | Temp: 24.66°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 39.58% | Temp: 24.63°C
 
 📦 Paquet prêt à l'envoi :
-   -> Deltas calculés : [4167, -86, -39, -39, -45]
+   -> Deltas calculés : [4166, -34, -57, -86, -31]
+   -> Taille JSON : 248 octets | Taille CBOR : 144 octets (Gain: -41.9%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 38.72% | Temp: 24.5°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 38.31% | Temp: 24.59°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 37.65% | Temp: 24.56°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 37.28% | Temp: 24.45°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 36.68% | Temp: 24.6°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3872, -41, -66, -37, -60]
    -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
    -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
 
-  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 39.02% | Temp: 23.91°C
-  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 38.41% | Temp: 24.01°C
-  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 38.09% | Temp: 24.13°C
-  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 37.79% | Temp: 24.09°C
-  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 37.33% | Temp: 24.14°C
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 35.99% | Temp: 24.67°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 35.14% | Temp: 24.65°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 34.46% | Temp: 24.59°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 33.79% | Temp: 24.59°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 33.13% | Temp: 24.46°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3599, -85, -68, -67, -66]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 32.51% | Temp: 24.44°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 32.03% | Temp: 24.59°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 31.62% | Temp: 24.73°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 30.74% | Temp: 24.64°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 30.03% | Temp: 24.75°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3251, -48, -41, -88, -71]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 29.60% | Temp: 24.74°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 31.30% | Temp: 24.88°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 32.95% | Temp: 24.83°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 35.31% | Temp: 24.75°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 37.48% | Temp: 24.61°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [2960, 170, 165, 236, 217]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 39.04% | Temp: 24.71°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 40.72% | Temp: 24.76°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 42.42% | Temp: 24.61°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 44.07% | Temp: 24.47°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 46.20% | Temp: 24.36°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3904, 168, 170, 165, 213]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 47.90% | Temp: 24.34°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 50.17% | Temp: 24.19°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 51.76% | Temp: 24.11°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 54.06% | Temp: 24.23°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 56.23% | Temp: 24.42°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4790, 227, 159, 230, 217]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 58.18% | Temp: 24.54°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 57.50% | Temp: 24.41°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 56.91% | Temp: 24.52°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 56.53% | Temp: 24.4°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 56.22% | Temp: 24.42°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5818, -68, -59, -38, -31]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 55.50% | Temp: 24.46°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 54.80% | Temp: 24.64°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 54.42% | Temp: 24.78°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 54.09% | Temp: 24.89°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 53.36% | Temp: 24.72°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5550, -70, -38, -33, -73]
+   -> Taille JSON : 248 octets | Taille CBOR : 144 octets (Gain: -41.9%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 52.49% | Temp: 24.56°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 52.05% | Temp: 24.74°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 51.40% | Temp: 24.91°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 50.92% | Temp: 24.87°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 50.04% | Temp: 24.77°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5249, -44, -65, -48, -88]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 49.24% | Temp: 24.71°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 48.65% | Temp: 24.84°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 47.96% | Temp: 24.71°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 47.56% | Temp: 24.76°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 46.82% | Temp: 24.71°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4924, -59, -69, -40, -74]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 45.94% | Temp: 24.85°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 45.05% | Temp: 24.78°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 44.64% | Temp: 24.76°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 43.88% | Temp: 24.68°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 43.55% | Temp: 24.75°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4594, -89, -41, -76, -33]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 42.70% | Temp: 24.55°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 41.96% | Temp: 24.69°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 41.66% | Temp: 24.6°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 40.82% | Temp: 24.76°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 40.51% | Temp: 24.93°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4270, -74, -30, -84, -31]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 39.82% | Temp: 24.85°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 39.30% | Temp: 24.66°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 38.78% | Temp: 24.8°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 37.90% | Temp: 24.71°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 37.52% | Temp: 24.64°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3982, -52, -52, -88, -38]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 37.21% | Temp: 24.72°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 36.36% | Temp: 24.57°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 35.62% | Temp: 24.65°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 34.77% | Temp: 24.53°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 34.07% | Temp: 24.36°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3721, -85, -74, -85, -70]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 33.59% | Temp: 24.4°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 32.80% | Temp: 24.36°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 32.07% | Temp: 24.43°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 31.36% | Temp: 24.45°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 30.78% | Temp: 24.57°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3359, -79, -73, -71, -58]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 29.94% | Temp: 24.64°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 32.01% | Temp: 24.74°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 34.24% | Temp: 24.69°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 36.54% | Temp: 24.56°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 38.63% | Temp: 24.42°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [2994, 207, 223, 230, 209]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 40.88% | Temp: 24.61°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 42.68% | Temp: 24.62°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 44.48% | Temp: 24.59°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 46.05% | Temp: 24.56°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 48.12% | Temp: 24.51°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4088, 180, 180, 157, 207]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 50.34% | Temp: 24.48°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 52.81% | Temp: 24.6°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 54.81% | Temp: 24.62°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 57.18% | Temp: 24.73°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 59.18% | Temp: 24.8°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5034, 247, 200, 237, 200]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 61.45% | Temp: 24.7°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 60.61% | Temp: 24.9°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 59.93% | Temp: 24.88°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 59.48% | Temp: 24.92°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 58.96% | Temp: 24.83°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [6145, -84, -68, -45, -52]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 58.40% | Temp: 24.97°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 58.05% | Temp: 24.92°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 57.74% | Temp: 24.78°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 57.34% | Temp: 24.59°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 56.74% | Temp: 24.52°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5840, -35, -31, -40, -60]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 56.43% | Temp: 24.38°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 55.71% | Temp: 24.25°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 54.94% | Temp: 24.19°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 54.45% | Temp: 24.06°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 54.03% | Temp: 23.94°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5643, -72, -77, -49, -42]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 53.37% | Temp: 23.85°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 52.65% | Temp: 23.78°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 51.97% | Temp: 23.86°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 51.53% | Temp: 23.78°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 51.05% | Temp: 23.68°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5337, -72, -68, -44, -48]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 50.74% | Temp: 23.67°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 50.33% | Temp: 23.72°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 49.55% | Temp: 23.9°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 48.79% | Temp: 23.88°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 48.35% | Temp: 24.02°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5074, -41, -78, -76, -44]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 47.49% | Temp: 24.09°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 47.17% | Temp: 23.97°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 46.55% | Temp: 23.83°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 45.79% | Temp: 23.81°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 45.07% | Temp: 23.96°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4749, -32, -62, -76, -72]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 44.29% | Temp: 23.99°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 43.48% | Temp: 23.97°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 42.89% | Temp: 23.77°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 42.52% | Temp: 23.61°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 41.65% | Temp: 23.47°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4429, -81, -59, -37, -87]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 40.79% | Temp: 23.35°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 40.37% | Temp: 23.44°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 40.05% | Temp: 23.58°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 39.33% | Temp: 23.56°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 38.66% | Temp: 23.51°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4079, -42, -32, -72, -67]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 38.00% | Temp: 23.33°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 37.29% | Temp: 23.2°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 36.97% | Temp: 23.37°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 36.19% | Temp: 23.32°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 35.60% | Temp: 23.49°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3800, -71, -32, -78, -59]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 35.05% | Temp: 23.45°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 34.18% | Temp: 23.6°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 33.43% | Temp: 23.52°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 32.87% | Temp: 23.64°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 32.42% | Temp: 23.46°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3505, -87, -75, -56, -45]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 31.84% | Temp: 23.35°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 30.96% | Temp: 23.4°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 30.50% | Temp: 23.38°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 29.66% | Temp: 23.44°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 29.00% | Temp: 23.27°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3184, -88, -46, -84, -66]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 28.41% | Temp: 23.15°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 30.43% | Temp: 23.13°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 32.61% | Temp: 23.2°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 34.24% | Temp: 23.15°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 35.96% | Temp: 23.24°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [2841, 202, 218, 163, 172]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 37.75% | Temp: 23.38°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 39.67% | Temp: 23.25°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 41.23% | Temp: 23.09°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 43.32% | Temp: 23.18°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 45.10% | Temp: 23.23°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3775, 192, 156, 209, 178]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 47.36% | Temp: 23.33°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 49.67% | Temp: 23.23°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 51.90% | Temp: 23.22°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 53.90% | Temp: 23.25°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 55.72% | Temp: 23.11°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4736, 231, 223, 200, 182]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 57.75% | Temp: 22.93°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 57.32% | Temp: 22.79°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 57.00% | Temp: 22.9°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 56.59% | Temp: 23.0°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 56.06% | Temp: 23.19°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5775, -43, -32, -41, -53]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 55.28% | Temp: 23.15°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 54.47% | Temp: 23.09°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 53.72% | Temp: 23.2°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 53.38% | Temp: 23.39°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 52.84% | Temp: 23.56°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5528, -81, -75, -34, -54]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 52.43% | Temp: 23.7°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 51.73% | Temp: 23.62°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 50.86% | Temp: 23.54°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 50.18% | Temp: 23.72°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 49.69% | Temp: 23.55°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5243, -70, -87, -68, -49]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 49.15% | Temp: 23.53°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 48.63% | Temp: 23.37°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 48.24% | Temp: 23.36°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 47.88% | Temp: 23.44°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 47.51% | Temp: 23.47°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4915, -52, -39, -36, -37]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 46.77% | Temp: 23.37°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 46.40% | Temp: 23.31°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 45.81% | Temp: 23.39°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 45.28% | Temp: 23.37°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 44.81% | Temp: 23.55°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4677, -37, -59, -53, -47]
+   -> Taille JSON : 248 octets | Taille CBOR : 144 octets (Gain: -41.9%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 44.28% | Temp: 23.43°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 43.78% | Temp: 23.56°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 42.92% | Temp: 23.5°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 42.18% | Temp: 23.44°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 41.80% | Temp: 23.5°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4428, -50, -86, -74, -38]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 40.91% | Temp: 23.52°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 40.36% | Temp: 23.7°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 39.78% | Temp: 23.67°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 39.22% | Temp: 23.66°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 38.49% | Temp: 23.78°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4091, -55, -58, -56, -73]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 37.97% | Temp: 23.88°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 37.41% | Temp: 23.89°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 37.09% | Temp: 23.86°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 36.75% | Temp: 23.96°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 36.42% | Temp: 24.08°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3797, -56, -32, -34, -33]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 35.99% | Temp: 23.98°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 35.14% | Temp: 23.83°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 34.65% | Temp: 23.82°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 34.28% | Temp: 23.72°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 33.74% | Temp: 23.73°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3599, -85, -49, -37, -54]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 33.43% | Temp: 23.53°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 32.78% | Temp: 23.69°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 32.31% | Temp: 23.51°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 31.56% | Temp: 23.45°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 31.18% | Temp: 23.33°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3343, -65, -47, -75, -38]
+   -> Taille JSON : 248 octets | Taille CBOR : 144 octets (Gain: -41.9%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 30.51% | Temp: 23.41°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 32.20% | Temp: 23.49°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 33.85% | Temp: 23.69°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 35.92% | Temp: 23.64°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 38.42% | Temp: 23.55°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [3051, 169, 165, 207, 250]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 40.89% | Temp: 23.54°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 42.60% | Temp: 23.59°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 44.19% | Temp: 23.43°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 46.15% | Temp: 23.56°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 48.26% | Temp: 23.57°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [4089, 171, 159, 196, 211]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 50.46% | Temp: 23.69°C
+  [Mesure 2/5] (💧 S9I ON) Humidité Sol: 51.97% | Temp: 23.66°C
+  [Mesure 3/5] (💧 S9I ON) Humidité Sol: 54.07% | Temp: 23.57°C
+  [Mesure 4/5] (💧 S9I ON) Humidité Sol: 56.47% | Temp: 23.61°C
+  [Mesure 5/5] (💧 S9I ON) Humidité Sol: 58.42% | Temp: 23.7°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5046, 151, 210, 240, 195]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (💧 S9I ON) Humidité Sol: 60.80% | Temp: 23.56°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 60.40% | Temp: 23.43°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 60.04% | Temp: 23.42°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 59.24% | Temp: 23.47°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 58.53% | Temp: 23.49°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [6080, -40, -36, -80, -71]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 57.94% | Temp: 23.46°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 57.44% | Temp: 23.58°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 56.62% | Temp: 23.66°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 55.76% | Temp: 23.68°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 55.20% | Temp: 23.79°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5794, -50, -82, -86, -56]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 54.42% | Temp: 23.89°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 53.71% | Temp: 23.69°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 53.00% | Temp: 23.69°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 52.34% | Temp: 23.8°C
+  [Mesure 5/5] (☀️ S9I OFF) Humidité Sol: 51.88% | Temp: 23.9°C
+
+📦 Paquet prêt à l'envoi :
+   -> Deltas calculés : [5442, -71, -71, -66, -46]
+   -> Taille JSON : 249 octets | Taille CBOR : 144 octets (Gain: -42.2%)
+   -> Hex CBOR : 86a662626e781975726e3a6465763a6d61633a6167726f5f6e6f64655f30...
+
+  [Mesure 1/5] (☀️ S9I OFF) Humidité Sol: 51.27% | Temp: 23.96°C
+  [Mesure 2/5] (☀️ S9I OFF) Humidité Sol: 50.63% | Temp: 24.08°C
+  [Mesure 3/5] (☀️ S9I OFF) Humidité Sol: 49.91% | Temp: 24.28°C
+  [Mesure 4/5] (☀️ S9I OFF) Humidité Sol: 49.32% | Temp: 24.16°C
 Traceback (most recent call last):
   File "C:\Users\PC\Downloads\IOT\smart-agro-iot\sensors_node.py", line 123, in <module>
     run_sensor()

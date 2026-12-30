@@ -1,0 +1,8 @@
+cat <<'EOF' > .gitignore
+.venv/
+__pycache__/
+*.pyc
+logs/
+agro_data.json
+pump_state.json
+EOF

@@ -1,5 +1,21 @@
 🚰 Démarrage de l'Actionneur CoAP (Pompe) sur coap://127.0.0.1:5683 ...
    -> Ressources exposées : /.well-known/core et /pompe/etat (GET / PUT)
+
+⚡ Commande CoAP PUT reçue -> Pompe d'arrosage : 💧 [ON]
+
+⚡ Commande CoAP PUT reçue -> Pompe d'arrosage : 🛑 [OFF]
+
+⚡ Commande CoAP PUT reçue -> Pompe d'arrosage : 💧 [ON]
+
+⚡ Commande CoAP PUT reçue -> Pompe d'arrosage : 🛑 [OFF]
+
+⚡ Commande CoAP PUT reçue -> Pompe d'arrosage : 💧 [ON]
+
+⚡ Commande CoAP PUT reçue -> Pompe d'arrosage : 🛑 [OFF]
+
+⚡ Commande CoAP PUT reçue -> Pompe d'arrosage : 💧 [ON]
+
+⚡ Commande CoAP PUT reçue -> Pompe d'arrosage : 🛑 [OFF]
 Traceback (most recent call last):
   File "C:\Users\PC\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 127, in run
     return self._loop.run_until_complete(task)

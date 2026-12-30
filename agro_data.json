@@ -2,356 +2,6 @@
   "measurements": [
     {
       "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:40:21",
-      "humidity": 49.65,
-      "temperature": 20.43,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:40:31",
-      "humidity": 46.85,
-      "temperature": 20.58,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:40:41",
-      "humidity": 44.43,
-      "temperature": 20.29,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:40:51",
-      "humidity": 41.62,
-      "temperature": 20.22,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:41:01",
-      "humidity": 39.46,
-      "temperature": 20.54,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:41:11",
-      "humidity": 36.91,
-      "temperature": 20.79,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:41:21",
-      "humidity": 34.34,
-      "temperature": 20.91,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:41:31",
-      "humidity": 32.03,
-      "temperature": 20.93,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:41:41",
-      "humidity": 29.5,
-      "temperature": 20.68,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:41:51",
-      "humidity": 37.67,
-      "temperature": 20.58,
-      "pump_on": true
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:42:01",
-      "humidity": 47.62,
-      "temperature": 20.81,
-      "pump_on": true
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:42:11",
-      "humidity": 58.49,
-      "temperature": 20.89,
-      "pump_on": true
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:42:21",
-      "humidity": 57.73,
-      "temperature": 20.94,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:42:31",
-      "humidity": 54.81,
-      "temperature": 20.75,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:42:41",
-      "humidity": 51.81,
-      "temperature": 20.59,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:42:51",
-      "humidity": 49.01,
-      "temperature": 20.27,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:43:01",
-      "humidity": 46.18,
-      "temperature": 20.29,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:43:11",
-      "humidity": 42.94,
-      "temperature": 20.53,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:43:21",
-      "humidity": 40.26,
-      "temperature": 20.75,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:43:31",
-      "humidity": 37.44,
-      "temperature": 20.5,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:43:41",
-      "humidity": 34.61,
-      "temperature": 20.64,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:43:51",
-      "humidity": 31.63,
-      "temperature": 20.57,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:44:01",
-      "humidity": 39.84,
-      "temperature": 20.18,
-      "pump_on": true
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:44:11",
-      "humidity": 49.1,
-      "temperature": 19.94,
-      "pump_on": true
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:44:21",
-      "humidity": 59.05,
-      "temperature": 19.62,
-      "pump_on": true
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:44:31",
-      "humidity": 58.34,
-      "temperature": 19.7,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:44:41",
-      "humidity": 55.35,
-      "temperature": 19.82,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:44:51",
-      "humidity": 51.59,
-      "temperature": 19.57,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:45:01",
-      "humidity": 48.27,
-      "temperature": 19.45,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:45:11",
-      "humidity": 44.89,
-      "temperature": 19.11,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:45:21",
-      "humidity": 41.88,
-      "temperature": 19.05,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:45:31",
-      "humidity": 38.85,
-      "temperature": 19.18,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:45:42",
-      "humidity": 36.01,
-      "temperature": 18.95,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:45:52",
-      "humidity": 33.39,
-      "temperature": 18.78,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:46:02",
-      "humidity": 30.11,
-      "temperature": 18.94,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:46:12",
-      "humidity": 37.27,
-      "temperature": 18.81,
-      "pump_on": true
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:46:22",
-      "humidity": 48.03,
-      "temperature": 19.08,
-      "pump_on": true
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:46:32",
-      "humidity": 58.37,
-      "temperature": 18.96,
-      "pump_on": true
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:46:42",
-      "humidity": 57.25,
-      "temperature": 18.98,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:46:52",
-      "humidity": 54.41,
-      "temperature": 18.91,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:47:02",
-      "humidity": 51.55,
-      "temperature": 19.09,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:47:12",
-      "humidity": 48.1,
-      "temperature": 19.01,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:47:22",
-      "humidity": 44.61,
-      "temperature": 19.02,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:47:32",
-      "humidity": 41.68,
-      "temperature": 19.11,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:47:42",
-      "humidity": 38.24,
-      "temperature": 19.19,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:47:52",
-      "humidity": 35.21,
-      "temperature": 19.19,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:48:02",
-      "humidity": 32.48,
-      "temperature": 19.16,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:48:12",
-      "humidity": 30.3,
-      "temperature": 18.86,
-      "pump_on": false
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:48:22",
-      "humidity": 37.93,
-      "temperature": 18.6,
-      "pump_on": true
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
-      "timestamp": "13:48:32",
-      "humidity": 47.5,
-      "temperature": 18.16,
-      "pump_on": true
-    },
-    {
-      "device_id": "urn:dev:mac:agro_node_01:",
       "timestamp": "13:48:42",
       "humidity": 56.94,
       "temperature": 18.02,
@@ -699,44 +349,359 @@
       "humidity": 39.58,
       "temperature": 24.11,
       "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:04:40",
+      "humidity": 42.37,
+      "temperature": 24.45,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:04:50",
+      "humidity": 39.58,
+      "temperature": 24.6,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:05:00",
+      "humidity": 36.68,
+      "temperature": 24.54,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:05:10",
+      "humidity": 33.13,
+      "temperature": 24.59,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:05:20",
+      "humidity": 30.03,
+      "temperature": 24.63,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:05:30",
+      "humidity": 37.48,
+      "temperature": 24.76,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:05:40",
+      "humidity": 46.2,
+      "temperature": 24.58,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:05:50",
+      "humidity": 56.23,
+      "temperature": 24.26,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:06:00",
+      "humidity": 56.22,
+      "temperature": 24.46,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:06:10",
+      "humidity": 53.36,
+      "temperature": 24.7,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:06:20",
+      "humidity": 50.04,
+      "temperature": 24.77,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:06:30",
+      "humidity": 46.82,
+      "temperature": 24.75,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:06:40",
+      "humidity": 43.55,
+      "temperature": 24.76,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:06:50",
+      "humidity": 40.51,
+      "temperature": 24.71,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:07:00",
+      "humidity": 37.52,
+      "temperature": 24.73,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:07:10",
+      "humidity": 34.07,
+      "temperature": 24.57,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:07:20",
+      "humidity": 30.78,
+      "temperature": 24.44,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:07:30",
+      "humidity": 38.63,
+      "temperature": 24.61,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:07:40",
+      "humidity": 48.12,
+      "temperature": 24.58,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:07:50",
+      "humidity": 59.18,
+      "temperature": 24.65,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:08:00",
+      "humidity": 58.96,
+      "temperature": 24.85,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:08:10",
+      "humidity": 56.74,
+      "temperature": 24.76,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:08:20",
+      "humidity": 54.03,
+      "temperature": 24.16,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:08:30",
+      "humidity": 51.05,
+      "temperature": 23.79,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:08:40",
+      "humidity": 48.35,
+      "temperature": 23.84,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:08:50",
+      "humidity": 45.07,
+      "temperature": 23.93,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:09:00",
+      "humidity": 41.65,
+      "temperature": 23.76,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:09:10",
+      "humidity": 38.66,
+      "temperature": 23.49,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:09:20",
+      "humidity": 35.6,
+      "temperature": 23.34,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:09:30",
+      "humidity": 32.42,
+      "temperature": 23.53,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:09:41",
+      "humidity": 29.0,
+      "temperature": 23.37,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:09:51",
+      "humidity": 35.96,
+      "temperature": 23.17,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:10:01",
+      "humidity": 45.1,
+      "temperature": 23.23,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:10:11",
+      "humidity": 55.72,
+      "temperature": 23.23,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:10:21",
+      "humidity": 56.06,
+      "temperature": 22.96,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:10:31",
+      "humidity": 52.84,
+      "temperature": 23.28,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:10:41",
+      "humidity": 49.69,
+      "temperature": 23.63,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:10:51",
+      "humidity": 47.51,
+      "temperature": 23.43,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:11:01",
+      "humidity": 44.81,
+      "temperature": 23.4,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:11:11",
+      "humidity": 41.8,
+      "temperature": 23.49,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:11:21",
+      "humidity": 38.49,
+      "temperature": 23.67,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:11:31",
+      "humidity": 36.42,
+      "temperature": 23.93,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:11:41",
+      "humidity": 33.74,
+      "temperature": 23.82,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:11:51",
+      "humidity": 31.18,
+      "temperature": 23.5,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:12:01",
+      "humidity": 38.42,
+      "temperature": 23.56,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:12:11",
+      "humidity": 48.26,
+      "temperature": 23.54,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:12:21",
+      "humidity": 58.42,
+      "temperature": 23.65,
+      "pump_on": true
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:12:31",
+      "humidity": 58.53,
+      "temperature": 23.47,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:12:41",
+      "humidity": 55.2,
+      "temperature": 23.63,
+      "pump_on": false
+    },
+    {
+      "device_id": "urn:dev:mac:agro_node_01:",
+      "timestamp": "15:12:51",
+      "humidity": 51.88,
+      "temperature": 23.79,
+      "pump_on": false
     }
   ],
   "events": [
-    {
-      "timestamp": "2026-12-30 13:25:00",
-      "type": "ALERTE_SECHERESSE",
-      "message": "Humidit\u00e9 critique (31.12% < 32.0%). Activation de la pompe !"
-    },
-    {
-      "timestamp": "2026-12-30 13:25:30",
-      "type": "IRRIGATION_TERMINEE",
-      "message": "Humidit\u00e9 optimale atteinte (57.27% > 55.0%). Arr\u00eat de la pompe."
-    },
-    {
-      "timestamp": "2026-12-30 13:27:10",
-      "type": "ALERTE_SECHERESSE",
-      "message": "Humidit\u00e9 critique (29.89% < 32.0%). Activation de la pompe !"
-    },
-    {
-      "timestamp": "2026-12-30 13:27:40",
-      "type": "IRRIGATION_TERMINEE",
-      "message": "Humidit\u00e9 optimale atteinte (57.19% > 55.0%). Arr\u00eat de la pompe."
-    },
-    {
-      "timestamp": "2026-12-30 13:29:20",
-      "type": "ALERTE_SECHERESSE",
-      "message": "Humidit\u00e9 critique (29.64% < 32.0%). Activation de la pompe !"
-    },
-    {
-      "timestamp": "2026-12-30 13:30:01",
-      "type": "IRRIGATION_TERMINEE",
-      "message": "Humidit\u00e9 optimale atteinte (64.28% > 55.0%). Arr\u00eat de la pompe."
-    },
-    {
-      "timestamp": "2026-12-30 13:30:41",
-      "type": "IRRIGATION_TERMINEE",
-      "message": "Humidit\u00e9 optimale atteinte (62.51% > 55.0%). Arr\u00eat de la pompe."
-    },
     {
       "timestamp": "2026-12-30 13:32:31",
       "type": "ALERTE_SECHERESSE",
@@ -846,6 +811,46 @@
       "timestamp": "2026-12-30 13:55:03",
       "type": "IRRIGATION_TERMINEE",
       "message": "Humidit\u00e9 optimale atteinte (55.99% > 55.0%). Arr\u00eat de la pompe."
+    },
+    {
+      "timestamp": "2026-12-30 15:05:20",
+      "type": "ALERTE_SECHERESSE",
+      "message": "Humidit\u00e9 critique (30.03% < 32.0%). Activation de la pompe !"
+    },
+    {
+      "timestamp": "2026-12-30 15:05:50",
+      "type": "IRRIGATION_TERMINEE",
+      "message": "Humidit\u00e9 optimale atteinte (56.23% > 55.0%). Arr\u00eat de la pompe."
+    },
+    {
+      "timestamp": "2026-12-30 15:07:20",
+      "type": "ALERTE_SECHERESSE",
+      "message": "Humidit\u00e9 critique (30.78% < 32.0%). Activation de la pompe !"
+    },
+    {
+      "timestamp": "2026-12-30 15:07:50",
+      "type": "IRRIGATION_TERMINEE",
+      "message": "Humidit\u00e9 optimale atteinte (59.18% > 55.0%). Arr\u00eat de la pompe."
+    },
+    {
+      "timestamp": "2026-12-30 15:09:41",
+      "type": "ALERTE_SECHERESSE",
+      "message": "Humidit\u00e9 critique (29.0% < 32.0%). Activation de la pompe !"
+    },
+    {
+      "timestamp": "2026-12-30 15:10:11",
+      "type": "IRRIGATION_TERMINEE",
+      "message": "Humidit\u00e9 optimale atteinte (55.72% > 55.0%). Arr\u00eat de la pompe."
+    },
+    {
+      "timestamp": "2026-12-30 15:11:51",
+      "type": "ALERTE_SECHERESSE",
+      "message": "Humidit\u00e9 critique (31.18% < 32.0%). Activation de la pompe !"
+    },
+    {
+      "timestamp": "2026-12-30 15:12:21",
+      "type": "IRRIGATION_TERMINEE",
+      "message": "Humidit\u00e9 optimale atteinte (58.42% > 55.0%). Arr\u00eat de la pompe."
     }
   ]
 }
